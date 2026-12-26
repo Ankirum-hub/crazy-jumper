@@ -1,0 +1,77 @@
+Sound effects of the main menu's film (assets/sfx/attract.wav)
+
+Mixed from sounds of earshot, by Leon Lin: https://github.com/Leonxlnx/earshot
+
+MIT License
+
+Copyright (c) 2026 Leon Lin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Some of these sounds were made from public domain recordings (CC0 1.0 or an explicit dedication), by:
+
+- "Apartment door, closing #3" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/apartment-door-closing-3-s2423.html (impact/slam)
+- "Apartment door, closing #4" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/apartment-door-closing-4-s2424.html (impact/slam)
+- VCSL by Versilian Studios (CC0 1.0), https://github.com/sgossner/VCSL (boom/wide, braam/brass, anvil/strike)
+- "Deep Whoosh #6" by Kinoton (CC0 1.0), https://freesound.org/people/Kinoton/sounds/558826 (whoosh/heavy)
+- "bdrum_f_1.wav" by vsco (CC0 1.0), https://github.com/sgossner/VSCO-2-CE (boom/wide, explosion/huge, braam/brass)
+- "Small Explosion (by lorenzgillner)" by lorenzgillner (CC0 1.0), https://freesound.org/people/lorenzgillner/sounds/271979 (explosion/huge, explosion/near)
+- "rpg-audio/dropLeather" by Kenney (kenney.nl) (CC0 1.0), https://kenney.nl/assets/rpg-audio (impact/slam, bag/drop)
+- "Bag Drop Soft Surface 2" by BenjaminNelan (CC0 1.0), https://freesound.org/people/BenjaminNelan/sounds/584441 (impact/slam, bag/drop)
+- "Canvas bag on floor" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/canvas-bag-on-floor-s0576.html (impact/slam, bag/drop)
+- Big Rusty Drums by Karoryfer Samples (CC0 1.0), https://github.com/sfzinstruments/karoryfer.big-rusty-drums (braam/brass)
+- "Forest Thunder (by Electroviolence)" by Electroviolence (CC0 1.0), https://freesound.org/people/Electroviolence/sounds/234536 (explosion/huge)
+- "Thunder (by Fission9)" by Fission9 (CC0 1.0), https://freesound.org/people/Fission9/sounds/465314 (explosion/huge)
+- "Flag #6" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/flag-6-s1792.html (cloth/flag)
+- "Flag #4" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/flag-4-s1790.html (cloth/flag)
+- "Flag #2" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/flag-2-s1788.html (cloth/flag)
+- "Freezer closure" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/freezer-closure-s0446.html (impact/slam)
+- "Door closures" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/door-closures-s0545.html (impact/slam)
+- "[Boom SFX] air effect 1 (by waveplaySFX)" by waveplaySFX (CC0 1.0), https://freesound.org/people/waveplaySFX/sounds/264211 (boom/heavy)
+- "BOOM IMPACT 2 (by XHALE303)" by XHALE303 (CC0 1.0), https://freesound.org/people/XHALE303/sounds/535592 (boom/heavy)
+- "Boom 1 (by greenvwbeetle)" by greenvwbeetle (CC0 1.0), https://freesound.org/people/greenvwbeetle/sounds/343451 (boom/heavy)
+- "Sword" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/sword-s0129.html (shine/blade, sword/draw)
+- "Sword Drawing 1.wav (by paulfabb)" by paulfabb (CC0 1.0), https://freesound.org/people/paulfabb/sounds/577619 (shine/blade, sword/draw)
+- "Drawing a sword (by Denys)" by Denys (CC0 1.0), https://freesound.org/people/Denys/sounds/394338 (shine/blade, sword/draw)
+- "Tiny Splash (by dslrguide)" by dslrguide (CC0 1.0), https://freesound.org/people/dslrguide/sounds/321490 (splash/plunge)
+- "Splash-eau-goudron1.wav (by rombart)" by rombart (CC0 1.0), https://freesound.org/people/rombart/sounds/186748 (splash/plunge)
+- "Medium chain #2" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/medium-chain-2-s0361.html (chain/rattle)
+- "Medium Chain #1" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/medium-chain-1-s0360.html (chain/rattle)
+- "Small chain #3" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/small-chain-3-s0357.html (chain/rattle)
+- "Metal barrier: Closure #1" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/grinding-metal-barrier-closure-1-s2358.html (gate/metal)
+- "Metal barrier: Opening #3" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/grinding-metal-barrier-opening-3-s2357.html (gate/metal)
+- "Reptiles - Snake; Timber Rattlesnake, Rattle, Close Perspective" by TheKingOfGeeks360 (CC0 1.0), https://freesound.org/people/TheKingOfGeeks360/sounds/855914/ (snake/rattle)
+- "Breathless Man" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/breathless-man-s1103.html (breath/pant)
+- "Breathless Woman" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/breathless-woman-s1345.html (breath/pant)
+- "Bear Angry Growl" by celldroid (CC0 1.0), https://freesound.org/people/celldroid/sounds/763026/ (bear/growl)
+- "Eat a Rusk" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/eat-a-rusk-s0407.html (apple/bite)
+- "Cat Hissing" by aunrea (CC0 1.0), https://freesound.org/people/aunrea/sounds/485952/ (cat/hiss)
+- "cat hiss.wav" by patchytherat (CC0 1.0), https://freesound.org/people/patchytherat/sounds/532225/ (cat/hiss)
+- "Laugh 01.wav" by ANARKYA (CC0 1.0), https://freesound.org/people/ANARKYA/sounds/388252/ (laugh/person)
+- "Laughter of Children" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/laughter-of-children-s1660.html (laugh/person)
+- "Male Gasp 1.wav" by jawbutch (CC0 1.0), https://freesound.org/people/jawbutch/sounds/344407/ (gasp/breath)
+- "Male Gasp 4.wav" by jawbutch (CC0 1.0), https://freesound.org/people/jawbutch/sounds/344415/ (gasp/breath)
+- "Gasp 4.wav" by jayfrosting (CC0 1.0), https://freesound.org/people/jayfrosting/sounds/333396/ (gasp/breath)
+- "Heart Beat" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/heart-beat-s0218.html (heart/beat)
+- "Woman scream.wav" by Vidrik (CC0 1.0), https://freesound.org/people/Vidrik/sounds/384213/ (scream/person)
+- "Strong Wind in a Village" by Joseph Sardin (BigSoundBank.com) (CC0 1.0), https://bigsoundbank.com/strong-wind-in-a-village-s0625.html (wind/gale)
+- "Shot of Winchester Magnum XTR" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/shot-of-winchester-magnum-xtr-s0397.html (gunshot/rifle)
+- "Pistol, cocking #2" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/pistol-cocking-2-s1985.html (gun/reload)
+- "Gun, loading #4" by BigSoundBank (bigsoundbank.com) (CC0 1.0), https://bigsoundbank.com/gun-loading-4-s1991.html (gun/reload)
