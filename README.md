@@ -1,4 +1,4 @@
-<h1 align="center"><img src="images/poster.webp" alt="Crazy Jumper! The explorer raises a golden sword and carries the princess, in front of the gingerbread giant, the Snake King and their monsters"></h1>
+<h1 align="center"><img src="images/poster_4x3.webp" alt="Crazy Jumper! The explorer raises a golden sword and carries the princess, in front of the gingerbread giant, the Snake King and their monsters"></h1>
 
 <p align="center"><b>A pixel art platformer where every jump can be your last, and every death is worth watching.</b></p>
 
